@@ -1,0 +1,56 @@
+
+===== RELATÓRIO CLIMÁTICO =====
+Data/Hora: 20/04/2026, 16:48:58
+Cidade: São Paulo - SP
+Temperatura: 22°C
+Condição: Predominantemente ensolarado
+Umidade: 50%
+===============================
+
+===== RELATÓRIO CLIMÁTICO =====
+Data/Hora: 20/04/2026, 16:53:51
+Cidade: São Paulo - SP
+Temperatura: 22°C
+Condição: Predominantemente ensolarado
+Umidade: 51%
+===============================
+
+===== RELATÓRIO CLIMÁTICO =====
+Data/Hora: 20/04/2026, 16:57:02
+Cidade: São Paulo - SP
+Temperatura: 22°C
+Condição: Ensolarado
+Umidade: 51%
+===============================
+
+===== RELATÓRIO CLIMÁTICO =====
+Data/Hora: 20/04/2026, 17:00:07
+Cidade: São Paulo - SP
+Temperatura: 22°C
+Condição: Ensolarado
+Umidade: 52%
+===============================
+
+===== RELATÓRIO CLIMÁTICO =====
+Data/Hora: 20/04/2026, 17:02:20
+Cidade: São Paulo - SP
+Temperatura: 22°C
+Condição: Ensolarado
+Umidade: 52%
+===============================
+
+===== RELATÓRIO CLIMÁTICO =====
+Data/Hora: 20/04/2026, 17:03:18
+Cidade: São Paulo - SP
+Temperatura: 22°C
+Condição: Ensolarado
+Umidade: 52%
+===============================
+
+===== RELATÓRIO CLIMÁTICO =====
+Data/Hora: 20/04/2026, 17:03:52
+Cidade: São Paulo - SP
+Temperatura: 22°C
+Condição: Ensolarado
+Umidade: 52%
+===============================
